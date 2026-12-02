@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# Local application data
+db.sqlite3
+media/
+private_doubt_uploads/
+chroma_db/
+staticfiles/
+
+# Deployment and editor files
+.vercel/
+.DS_Store
+Thumbs.db

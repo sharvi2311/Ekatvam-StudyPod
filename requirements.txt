@@ -1,0 +1,8 @@
+Django>=6.1,<6.2
+openpyxl>=3.1
+Pillow
+groq
+python-dotenv
+pypdf
+ddgs
+whitenoise
